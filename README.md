@@ -108,3 +108,10 @@ cd "C:\Users\IK\Documents\sistemas computacionales\Dise-o-e-Implementaci-n-de-Si
 node server.js
 npm.cmd start
 https://unlock-fragancias.onrender.com
+
+DATABASE_URL=postgresql://neondb_owner:npg_KL6e1xafrGPF@ep-frosty-mouse-b6cqc996-pooler.c-2.sa-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+PORT=3000
+ADMIN_DEV_MODE=true
+SESSION_SECRET=b6e14663b5d1e1f1651ece08df0f6a84c86f713392f4be39614ec547ccf5a5db
+APP_ORIGIN=https://unlock-fragancias.onrender.com
+NODE_ENV= production
