@@ -127,12 +127,17 @@ loginForm.addEventListener("submit", async (event) => {
                 resultado.error || "No se pudo iniciar sesión."
             );
         }
-
-        // Quitar los datos del sistema anterior.
+        
         localStorage.removeItem("usuario");
         localStorage.removeItem("sesionIniciada");
-
-        window.location.href = "/Views/index.html";
+        
+        if (resultado.usuario.admin === true) {
+            window.location.href = "/admin";
+        
+        } else {
+            window.location.href = "/Views/index.html";
+        }
+        
     } catch (error) {
         mensaje.textContent = error.message;
         mensaje.style.color = "red";
