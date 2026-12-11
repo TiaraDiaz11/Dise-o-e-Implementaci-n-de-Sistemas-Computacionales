@@ -1111,3 +1111,7 @@ h2{
     color: #a32020;
     font-size: 12px;
 }
+
+html {
+    scroll-behavior: smooth;
+}

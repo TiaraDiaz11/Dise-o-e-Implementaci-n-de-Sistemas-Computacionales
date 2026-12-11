@@ -124,14 +124,7 @@ function renderProductos(lista) {
                 </p>
 
                 <span>${formatearPrecio(producto.precio)}</span>
-
-                <button
-                    type="button"
-                    class="consultar-producto"
-                    data-consultar
-                >
-                    Consultar por WhatsApp
-                </button>
+                <button type="button" class="consultar-producto" data-consultar>Consultar por WhatsApp</button>
 
             </div>
         `;
@@ -462,7 +455,6 @@ function mostrarOpiniones() {
     if (opiniones.length === 0) {
         listaOpiniones.innerHTML = `
             <p class="sin-opiniones">
-                Todavía no hay opiniones. ¡Sé el primero en dejar la tuya!
             </p>
         `;
 
