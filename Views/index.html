@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <link rel="icon" type="image/jpeg" href="/assets/logo.jpg">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpeg" href="/assets/logo.jpg">
     <title>Unlock Fragancias</title>
     <link rel="stylesheet" href="/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,10 +14,11 @@
 <body>
 
     <header>
-        
         <nav class="navbar">
+
             <div class="logo">
                 <img src="/assets/logo.jpg" alt="Unlock Fragancias" class="logo-img">
+
                 <div class="brand-text">
                     <h1>UNLOCK</h1>
                     <span>FRAGANCIAS</span>
@@ -25,24 +26,35 @@
             </div>
 
             <ul class="nav-links">
+
                 <li>
                     <a href="#productos">Perfumes</a>
                 </li>
 
                 <li class="contacto-menu">
                     <a href="#" id="botonContacto">Contacto</a>
+
                     <div class="contacto-opciones" id="contactoOpciones">
 
                         <a href="https://wa.me/5492223500815" target="_blank" rel="noopener noreferrer">
-                            <img src="/assets/whatsapp.png" alt="WhatsApp">WhatsApp</a>
+                            <img src="/assets/whatsapp.png" alt="WhatsApp">
+                            WhatsApp
+                        </a>
+
                         <a href="https://www.instagram.com/unlockfragancias__/" target="_blank" rel="noopener noreferrer">
-                            <img src="/assets/Instagram.png" alt="Instagram">Instagram</a>
+                            <img src="/assets/Instagram.png" alt="Instagram">
+                            Instagram
+                        </a>
 
                     </div>
                 </li>
+
                 <li>
-                    <a href="/admin" id="enlaceAdmin" style="display: none;"> Administración </a>
+                    <a href="/admin" id="enlaceAdmin" style="display: none;">
+                        Administración
+                    </a>
                 </li>
+
             </ul>
 
             <div class="icons">
@@ -50,6 +62,7 @@
                 <div class="search-container">
 
                     <input type="text" id="buscador" placeholder="Buscar perfume...">
+
                     <svg class="icon-svg search-icon" viewBox="0 0 24 24" fill="none">
                         <circle cx="11" cy="11" r="7"></circle>
                         <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
@@ -58,121 +71,90 @@
                 </div>
 
                 <div class="icon-container" id="abrirFavoritos" title="Favoritos">
+
                     <svg class="icon-svg" viewBox="0 0 24 24" fill="none">
-                        <path d="M12 21s-7-4.35-9.5-8.5C0 8 2.5 3 7 3c2.3 0 4 1.2 5 3 1-1.8 2.7-3 5-3 4.5 0 7 5 4.5 9.5C19 16.65 12 21 12 21z">
-                        </path>
+                        <path d="M12 21s-7-4.35-9.5-8.5C0 8 2.5 3 7 3c2.3 0 4 1.2 5 3 1-1.8 2.7-3 5-3 4.5 0 7 5 4.5 9.5C19 16.65 12 21 12 21z"></path>
                     </svg>
 
                     <span id="contadorFavoritos">0</span>
 
                 </div>
 
-                <div class="icon-container" id="abrirCarrito" title="Carrito">
-                    
-                    <svg class="icon-svg" viewBox="0 0 24 24" fill="none">
-                        <path d="M3 4h2l2 10h10l2-7H7"></path>
-                        <circle cx="9" cy="19" r="1"></circle>
-                        <circle cx="17" cy="19" r="1"></circle>
-                    </svg>
-                    <span id="contador">0</span>
-
-                </div>
-                <div class="cuenta-menu" id="cuentaMenu">
-                    <button type="button" id="enlaceUsuario" class="icon-container icono-usuario" aria-label="Iniciar sesión" aria-expanded="false" aria-controls="opcionesUsuario" disabled>
-                        <svg id="iconoUsuario" class="icon-svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                            <circle cx="12" cy="8" r="4"></circle>
-                            <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"></path>
-                        </svg>
-                        <span id="inicialUsuario" hidden></span>
-                    </button>
-                    
-                    <div id="opcionesUsuario" hidden>
-                        <button type="button" id="cerrarSesion"> Cerrar sesión </button>
-                        <p id="errorSesion" role="alert"></p>
-                    </div>
-                </div>
-            </div>
-
             </div>
 
         </nav>
-
     </header>
 
     <section class="products" id="productos">
+
         <h2>Fragancias destacadas</h2>
+
         <div class="categorias">
+
             <button class="categoria activo" data-filtro="todos">Todos</button>
             <button class="categoria" data-filtro="hombre">Hombre</button>
-            <button class="categoria" data-filtro="mujer"> Mujer </button>
+            <button class="categoria" data-filtro="mujer">Mujer</button>
             <button class="categoria" data-filtro="unisex">Unisex</button>
-            <button class="categoria" data-filtro="arabe"> Árabes</button>
+            <button class="categoria" data-filtro="arabe">Árabes</button>
             <button class="categoria" data-filtro="disenador">Diseñador</button>
             <button class="categoria" data-filtro="menor-mayor">Menor a mayor</button>
             <button class="categoria" data-filtro="mayor-menor">Mayor a menor</button>
+
         </div>
 
-            <div class="product-grid" id="productGrid"></div>
+        <div class="product-grid" id="productGrid"></div>
 
     </section>
 
     <div class="modal" id="modalFavoritos">
+
         <div class="modal-content">
             <button class="cerrar-modal" id="cerrarFavoritos">×</button>
             <h2>Mis favoritos</h2>
             <div id="listaFavoritos"></div>
         </div>
+
     </div>
 
     <section class="reviews">
-        
+
         <h2 class="opiniones">
             <span>Opiniones de Clientes</span>
         </h2>
-        
+
         <div class="form-opinion">
 
-        <h3>Dejanos tu opinión</h3>
-        <input type="text" id="nombreOpinion" placeholder="Tu nombre">
-        <textarea id="textoOpinion" placeholder="¿Qué te pareció tu experiencia?"></textarea>
+            <h3>Dejanos tu opinión</h3>
+            <input type="text" id="nombreOpinion" placeholder="Tu nombre">
+            <textarea id="textoOpinion" placeholder="¿Qué te pareció tu experiencia?"></textarea>
 
-        <div class="estrellas">
-            <button type="button" data-estrellas="1">★</button>
-            <button type="button" data-estrellas="2">★</button>
-            <button type="button" data-estrellas="3">★</button>
-            <button type="button" data-estrellas="4">★</button>
-            <button type="button" data-estrellas="5">★</button>
-        </div>
+            <div class="estrellas">
 
-        <button id="publicarOpinion">Publicar opinión</button>
-        <p id="mensajeOpinion"></p>
+                <button type="button" data-estrellas="1">★</button>
+                <button type="button" data-estrellas="2">★</button>
+                <button type="button" data-estrellas="3">★</button>
+                <button type="button" data-estrellas="4">★</button>
+                <button type="button" data-estrellas="5">★</button>
 
-    </div>
-    <div class="review-grid" id="listaOpiniones">
-    </div>
-
-</section>
-
-    <div class="modal" id="modalCarrito">
-        <div class="modal-content">
-            <button class="cerrar-modal" id="cerrarCarrito">×</button>
-            <h2>Mi carrito</h2>
-
-            <div id="listaCarrito"></div>
-            <div class="total-carrito">
-                <strong>Total:</strong>
-                <span id="totalCarrito">$0</span>
             </div>
 
-            <button class="vaciar-carrito" id="vaciarCarrito">Vaciar carrito</button>
+            <button id="publicarOpinion">Publicar opinión</button>
+            <p id="mensajeOpinion"></p>
+
         </div>
-    </div>
+
+        <div class="review-grid" id="listaOpiniones"></div>
+
+    </section>
 
     <div class="modal-ficha" id="modalFicha" hidden>
-        <div class="modal-ficha__overlay" data-cerrar-ficha></div>
 
+        <div class="modal-ficha__overlay" data-cerrar-ficha></div>
         <div class="modal-ficha__card" role="dialog" aria-modal="true" aria-labelledby="fichaTitulo">
-            <button class="modal-ficha__cerrar" id="cerrarFicha" data-cerrar-ficha aria-label="Cerrar">&times;</button>
+
+            <button class="modal-ficha__cerrar" id="cerrarFicha" data-cerrar-ficha aria-label="Cerrar">
+                &times;
+            </button>
 
             <img class="modal-ficha__img" id="fichaImg" src="" alt="">
             <p class="modal-ficha__marca" id="fichaMarca"></p>
@@ -180,12 +162,24 @@
             <span class="modal-ficha__precio" id="fichaPrecio"></span>
             <p class="modal-ficha__ml" id="fichaMl"></p>
             <p class="modal-ficha__desc" id="fichaDesc"></p>
-
             <ul class="modal-ficha__notas" id="fichaNotas"></ul>
-            <p class="modal-ficha__genero">Género: <span id="fichaGenero"></span></p>
 
-            <button class="modal-ficha__agregar" id="fichaAgregar">Agregar al carrito</button>
+            <p class="modal-ficha__genero">
+                Género: <span id="fichaGenero"></span>
+            </p>
+
+            <a
+                class="modal-ficha__agregar"
+                id="fichaWhatsApp"
+                href="https://wa.me/5492223500815"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Consultar por WhatsApp
+            </a>
+
         </div>
+
     </div>
 
     <footer>
@@ -195,7 +189,7 @@
     <div id="notificacion" class="notificacion" role="status" aria-live="polite" aria-atomic="true">
         <span class="notificacion__icono" aria-hidden="true">!</span>
         <p id="notificacionTexto"></p>
-        <button type="button" id="cerrarNotificacion" aria-label="Cerrar notificación"> × </button>
+        <button type="button" id="cerrarNotificacion" aria-label="Cerrar notificación">×</button>
     </div>
 
     <script src="/js/script.js"></script>

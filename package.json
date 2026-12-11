@@ -1,10 +1,10 @@
 {
   "name": "dise-o-e-implementaci-n-de-sistemas-computacionales",
   "version": "1.0.0",
-  "description": "PAGINA WEB DE PERFUMES:\r - Buscador\r - Precio contado\r - Precio en cuotas\r - Boton agregar a la bolsa o al carrito\r - Agregar a favoritos\r - Metodos de pago (Solo visual por ahora)\r - Imagenes del perfume (1 o 2)\r - Cantidad (30ml, 50ml, 100ml)\r - Categorias (Marcas, hombre, mujer, unisex, todos)\r - Login (Registrarse - iniciar sesion)\r - Api para la ubicacion real del local\r - Descripcion corta del perfume (Diseñador/Arabe, Salida, Corazon y familia olfativa)\r - Contacto (WhatsApp, Instagram)\r - Backend",
-  "main": "index.js",
+  "description": "Página web de Unlock Fragancias",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
   "repository": {
     "type": "git",
@@ -12,10 +12,6 @@
   },
   "keywords": [],
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/TiaraDiaz11/Dise-o-e-Implementaci-n-de-Sistemas-Computacionales/issues"
-  },
-  "homepage": "https://github.com/TiaraDiaz11/Dise-o-e-Implementaci-n-de-Sistemas-Computacionales#readme",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "connect-pg-simple": "^10.0.0",
