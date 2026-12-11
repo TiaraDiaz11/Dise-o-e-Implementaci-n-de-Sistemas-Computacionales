@@ -104,4 +104,7 @@ Terminado. Los métodos de pago son por ahora solo visuales.
 
 Proyecto académico sin licencia definida realizado por los alumnos de 7mo 5ta Grupo 1 Equipo 4.
 
+cd "C:\Users\IK\Documents\sistemas computacionales\Dise-o-e-Implementaci-n-de-Sistemas-Computacionales"
+node server.js
+npm.cmd start
 https://unlock-fragancias.onrender.com
