@@ -121,6 +121,8 @@ loginForm.addEventListener("submit", async (event) => {
         });
 
         const resultado = await respuesta.json();
+        console.log("Usuario que inició sesión:", resultado.usuario);
+        console.log("¿Es administrador?:", resultado.usuario.admin);
 
         if (!respuesta.ok) {
             throw new Error(

@@ -90,22 +90,9 @@ cd Dise-o-e-Implementaci-n-de-Sistemas-Computacionales
    node server.js
    ```
 
-6. Abrir el navegador en `http://localhost:3000`.
+navegador `http://localhost:3000`
 
-## 📅 Planificación
-
-En la carpeta `Gantt y Curva S` se encuentra el cronograma del proyecto (diagrama de Gantt y Curva S).
-
-## 📌 Estado del proyecto
-
-Terminado. Los métodos de pago son por ahora solo visuales.
-
-## 📄 Licencia
-
-Proyecto académico sin licencia definida realizado por los alumnos de 7mo 5ta Grupo 1 Equipo 4.
-
-cd "C:\Users\IK\Documents\sistemas computacionales\Dise-o-e-Implementaci-n-de-Sistemas-Computacionales"
-node server.js
+node server.js iniciar el servidor
 npm.cmd start
 https://unlock-fragancias-t.onrender.com/Views/index.html
 http://localhost:3000/Views/index.html

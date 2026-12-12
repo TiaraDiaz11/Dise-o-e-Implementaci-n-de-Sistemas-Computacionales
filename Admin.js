@@ -387,3 +387,86 @@ router.use((error, req, res, next) => {
 });
 
 module.exports = router;
+
+// Responder los errores sin enviar detalles internos de PostgreSQL.
+
+// Agregar marcas y segmentos.
+router.post("/catalogos/:tipo", async (req, res) => {
+    const { tipo } = req.params;
+    const nombre = typeof req.body?.nombre === "string"
+        ? req.body.nombre.trim()
+        : "";
+
+    if (!["marcas", "segmentos"].includes(tipo)) {
+        return res.status(400).json({
+            error: "Tipo de catálogo inválido."
+        });
+    }
+
+    if (!nombre || nombre.length > 150) {
+        return res.status(400).json({
+            error: "Ingresá un nombre válido."
+        });
+    }
+
+    let resultado;
+
+    if (tipo === "marcas") {
+        resultado = await pool.query(`
+            INSERT INTO marcas (nombre, activo)
+            VALUES ($1, TRUE)
+            RETURNING id, nombre, activo
+        `, [nombre]);
+    } else {
+        resultado = await pool.query(`
+            INSERT INTO categorias (nombre, tipo, activo)
+            VALUES ($1, 'segmento', TRUE)
+            RETURNING id, nombre, tipo, activo
+        `, [nombre]);
+    }
+
+    res.status(201).json({
+        mensaje: "Registro agregado correctamente.",
+        registro: resultado.rows[0]
+    });
+});
+
+// Eliminar marcas y segmentos desactivándolos.
+router.delete("/catalogos/:tipo/:id", async (req, res) => {
+    const { tipo } = req.params;
+    const id = validarId(req.params.id);
+
+    if (!["marcas", "segmentos"].includes(tipo)) {
+        return res.status(400).json({
+            error: "Tipo de catálogo inválido."
+        });
+    }
+
+    let resultado;
+
+    if (tipo === "marcas") {
+        resultado = await pool.query(`
+            UPDATE marcas
+            SET activo = FALSE
+            WHERE id = $1 AND activo = TRUE
+            RETURNING id
+        `, [id]);
+    } else {
+        resultado = await pool.query(`
+            UPDATE categorias
+            SET activo = FALSE
+            WHERE id = $1
+              AND tipo = 'segmento'
+              AND activo = TRUE
+            RETURNING id
+        `, [id]);
+    }
+
+    if (!resultado.rowCount) {
+        return res.status(404).json({
+            error: "El registro no existe o ya está inactivo."
+        });
+    }
+
+    res.json({ ok: true });
+});
